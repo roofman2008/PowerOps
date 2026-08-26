@@ -1,0 +1,35 @@
+PowerOps End User License Agreement
+
+This End User License Agreement applies to the PowerOps software installed by
+this setup package.
+
+1. License
+
+You may install and use PowerOps on systems you own or are authorized to operate.
+You may not use PowerOps to access, monitor, or control systems without
+authorization.
+
+2. Operational responsibility
+
+PowerOps can discover infrastructure and perform power operations when configured
+to do so. You are responsible for testing policies, protecting production systems,
+and confirming that automation settings match your operational authority.
+
+3. Secrets and privacy
+
+Do not place passwords, certificate passwords, license files, trial seal keys, or
+other secrets in source control, public logs, tickets, or screenshots. Setup
+stores runtime secrets only in the supported service environment file. Trial
+entitlement files and signed licenses must stay on the machine they are issued
+for unless your license terms say otherwise.
+
+4. No warranty
+
+PowerOps is provided without warranty. You are responsible for backup, monitoring,
+change control, and safe use in your environment.
+
+5. Third-party components
+
+PowerOps may include third-party components. Their licenses continue to apply.
+
+By installing PowerOps, you agree to these terms.
